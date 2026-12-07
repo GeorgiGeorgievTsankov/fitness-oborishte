@@ -540,6 +540,19 @@ footer {
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
 }
 
+.holiday-schedule {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.68);
+}
+
+.holiday-schedule p {
+  margin: 0.3rem 0;
+  font-size: 1.1rem;
+}
+
 
 
 /* Responsive Design */
@@ -621,6 +634,18 @@ footer {
 
   .carousel-item h1 {
     font-size: 2.5rem;
+  }
+
+  .carousel-section {
+    height: 100vh;
+  }
+
+  .holiday-schedule {
+    padding: 0.75rem 1rem;
+  }
+
+  .holiday-schedule p {
+    font-size: 0.95rem;
   }
 }
 
