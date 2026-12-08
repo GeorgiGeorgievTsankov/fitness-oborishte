@@ -632,6 +632,14 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  .carousel-item:nth-child(1) {
+    background-image: url("/img/herro-section-phone.png");
+    background-size: contain;
+    background-position: center center;
+    background-color: #000;
+    background-repeat: no-repeat;
+  }
+
   .carousel-item h1 {
     font-size: 1.5rem;
   }
